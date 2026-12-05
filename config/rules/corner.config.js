@@ -1,0 +1,36 @@
+module.exports = Object.freeze({
+  enabled: true,
+  ticksPerSecond: 60,
+  takeTimeoutSeconds: 20,
+  takeWarningSeconds: 5,
+  trackedPhases: Object.freeze(["match"]),
+  ballDiscId: 0,
+  field: Object.freeze({
+    left: -1400,
+    right: 1400,
+    top: -750,
+    goalTop: -130,
+    goalBottom: 130,
+    bottom: 750,
+  }),
+  spots: Object.freeze({
+    leftTop: Object.freeze({ x: -1382, y: -726 }),
+    leftBottom: Object.freeze({ x: -1382, y: 726 }),
+    rightTop: Object.freeze({ x: 1382, y: -726 }),
+    rightBottom: Object.freeze({ x: 1382, y: 726 }),
+  }),
+  kickDistance: 4,
+  kickMask: 16,
+  exclusionArea: Object.freeze({
+    enabled: true,
+    radius: 350,
+    hiddenPosition: Object.freeze({ x: 0, y: -2000 }),
+    // Haritada kullanilmayan free19, sadece korneri savunan oyunculara eklenir.
+    defenderFlag: 67108864,
+    redFlag: 2,
+    blueFlag: 4,
+    markerColor: 0x000003,
+  }),
+  announcementColor: 0xd7d7d7,
+  historyLimit: 32,
+});
