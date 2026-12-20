@@ -1,0 +1,17 @@
+module.exports = Object.freeze({
+  enabled: true,
+  ticksPerSecond: 60,
+  frameEveryTicks: 15,
+  maxEvents: 100000,
+  maxFrames: 20000,
+  minPassSpeed: 2,
+  minPassPath: 100,
+  minReceiverDistance: 75,
+  shortPassDistance: 350,
+  longPassDistance: 650,
+  pressureRadius: 100,
+  shotTimeoutTicks: 150,
+  goalX: 1400,
+  goalHalfWidth: 130,
+  shotMargin: 20,
+});

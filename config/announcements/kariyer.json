@@ -1,0 +1,328 @@
+{
+  "grup": "Bonservis ve kariyer",
+  "aciklama": "Özel kariyer komutları ve sonuç bildirimleri.",
+  "mesajlar": {
+    "career.title": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "▸ {name} · Kariyer",
+      "en": "▸ {name} · Career"
+    },
+    "career.value": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Bonservis: {value} · Son değişim: {change} · Trend: {trend}",
+      "en": "Market value: {value} · Last change: {change} · Trend: {trend}"
+    },
+    "career.card": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Mevki: {role} · OVR: {ovr} · {status}",
+      "en": "Role: {role} · OVR: {ovr} · {status}"
+    },
+    "career.attribute": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "{label}: {value}",
+      "en": "{label}: {value}"
+    },
+    "career.provisional": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Geçici değerlendirme (ilk 20 maç)",
+      "en": "Provisional (first 20 matches)"
+    },
+    "career.established": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Yerleşik değerlendirme",
+      "en": "Established evaluation"
+    },
+    "career.cardInsufficient": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "OVR için en az 3 uygun maç ve 10 dakika canlı oyun gerekir.",
+      "en": "OVR requires at least 3 eligible matches and 10 live minutes."
+    },
+    "career.form": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Son 5 maç: {status} · Ağırlıklı ortalama: {average}",
+      "en": "Last 5 matches: {status} · Weighted average: {average}"
+    },
+    "career.formRow": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "{date} · {result} · Not {rating} · {seconds} sn",
+      "en": "{date} · {result} · Rating {rating} · {seconds}s"
+    },
+    "career.record": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Kariyer bonservis rekoru: {value}",
+      "en": "Career peak value: {value}"
+    },
+    "career.participation": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "{count} uygun maç · {minutes} dakika canlı oyun",
+      "en": "{count} eligible matches · {minutes} live minutes"
+    },
+    "career.changed": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Bonservisin: {value} · {change} (%{percent})",
+      "en": "Market value: {value} · {change} ({percent}%)"
+    },
+    "career.newPeak": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Yeni bonservis rekorun: {value}",
+      "en": "New career peak: {value}"
+    },
+    "career.usage": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Kullanım: {command}",
+      "en": "Usage: {command}"
+    },
+    "career.compareUsage": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Kullanım: !karsilastir Deniz Efe veya !karsilastir Deniz Yılmaz | Efe Kaya",
+      "en": "Usage: !compare Deniz Efe or !compare Deniz Yılmaz | Efe Kaya"
+    },
+    "career.compareRow": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "{name} · {role} · Not {rating} · {value} · OVR {ovr}",
+      "en": "{name} · {role} · Rating {rating} · {value} · OVR {ovr}"
+    },
+    "career.notFound": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Oyuncu bulunamadı.",
+      "en": "Player not found."
+    },
+    "career.ambiguous": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Birden fazla oyuncu eşleşti; tam oyuncu adını yaz.",
+      "en": "Multiple players match; enter the full player name."
+    },
+    "career.empty": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Henüz yeterli uygun kayıt yok.",
+      "en": "No qualifying records yet."
+    },
+    "career.ranking": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Piyasa sırası: #{rank}",
+      "en": "Market rank: #{rank}"
+    },
+    "career.marketRow": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "#{rank} · {name} · {value}",
+      "en": "#{rank} · {name} · {value}"
+    },
+    "career.list.market": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "En değerli 10 oyuncu",
+      "en": "Top 10 market values"
+    },
+    "career.list.rising": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Son 7 gün · En çok yükselenler",
+      "en": "Last 7 days · Biggest risers"
+    },
+    "career.list.falling": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Son 7 gün · En çok düşenler",
+      "en": "Last 7 days · Biggest fallers"
+    },
+    "career.help": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Bonservis, form, OVR ve kariyer bilgileri",
+      "en": "Market value, form, OVR and career information"
+    },
+    "career.shooting": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Şut",
+      "en": "Shooting"
+    },
+    "career.passing": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Pas",
+      "en": "Passing"
+    },
+    "career.defending": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Savunma",
+      "en": "Defending"
+    },
+    "career.goalkeeping": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Kalecilik",
+      "en": "Goalkeeping"
+    },
+    "career.positioning": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Pozisyon",
+      "en": "Positioning"
+    },
+    "career.discipline": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Disiplin",
+      "en": "Discipline"
+    },
+    "career.consistency": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "İstikrar",
+      "en": "Consistency"
+    },
+    "career.role.goalkeeper": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Kaleci",
+      "en": "Goalkeeper"
+    },
+    "career.role.defender": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Defans",
+      "en": "Defender"
+    },
+    "career.role.midfielder": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Orta saha",
+      "en": "Midfielder"
+    },
+    "career.role.forward": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Forvet",
+      "en": "Forward"
+    },
+    "career.role.unknown": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Belirsiz",
+      "en": "Unknown"
+    },
+    "career.form.insufficient": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Yeterli veri yok (en az 3 maç)",
+      "en": "Insufficient data (at least 3 matches)"
+    },
+    "career.form.exceptional": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Olağanüstü",
+      "en": "Exceptional"
+    },
+    "career.form.good": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "İyi",
+      "en": "Good"
+    },
+    "career.form.steady": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "İstikrarlı",
+      "en": "Steady"
+    },
+    "career.form.low": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Düşük",
+      "en": "Low"
+    },
+    "career.form.declining": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Düşüşte",
+      "en": "Declining"
+    },
+    "career.result.W": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Galibiyet",
+      "en": "Win"
+    },
+    "career.result.D": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Beraberlik",
+      "en": "Draw"
+    },
+    "career.result.L": {
+      "neZaman": "Kariyer komutu veya başarılı maç sonucu kaydı sonrasında.",
+      "amac": "Oyuncuya kariyer durumunu kendi dilinde gösterir.",
+      "tur": "mesaj",
+      "tr": "Mağlubiyet",
+      "en": "Loss"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "grup": "Yetkili test araçları",
+  "aciklama": "Yetkilinin test veya kural yönetimi işlemini açıklar.",
+  "mesajlar": {
+    "testMap.opened": {
+      "neZaman": "Yetkili test komutu ile harita açma başarılı olduğunda yalnız komutu yazana açılan harita bilgisi.",
+      "amac": "Yetkilinin test veya kural yönetimi işlemini açıklar.",
+      "tur": "mesaj",
+      "tr": "🧪 Test haritası açıldı: {map}",
+      "en": "🧪 Test map opened: {map}"
+    },
+    "testMap.match": {
+      "neZaman": "Yetkili test haritası açma/durum çıktısındaki harita adı parçası; normal oyuncu sohbetine bağımsız gönderilmez.",
+      "amac": "Yetkilinin test veya kural yönetimi işlemini açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Ana maç",
+      "en": "Main match"
+    },
+    "testMap.little_match": {
+      "neZaman": "Yetkili test haritası açma/durum çıktısındaki harita adı parçası; normal oyuncu sohbetine bağımsız gönderilmez.",
+      "amac": "Yetkilinin test veya kural yönetimi işlemini açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Küçük maç",
+      "en": "Little match"
+    },
+    "testMap.formation": {
+      "neZaman": "Yetkili test haritası açma/durum çıktısındaki harita adı parçası; normal oyuncu sohbetine bağımsız gönderilmez.",
+      "amac": "Yetkilinin test veya kural yönetimi işlemini açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Diziliş",
+      "en": "Formation"
+    },
+    "testMap.shootout": {
+      "neZaman": "Yetkili test haritası açma/durum çıktısındaki harita adı parçası; normal oyuncu sohbetine bağımsız gönderilmez.",
+      "amac": "Yetkilinin test veya kural yönetimi işlemini açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Seri penaltılar",
+      "en": "Penalty shootout"
+    },
+    "testMode.closed": {
+      "neZaman": "!test kapat/off başarılı olduğunda yalnız komutu yazana normal oda akışına dönüldüğü bilgisi.",
+      "amac": "Yetkilinin test veya kural yönetimi işlemini açıklar.",
+      "tur": "mesaj",
+      "tr": "🧪 Test modu kapatıldı; normal oda akışı aktif.",
+      "en": "🧪 Test mode closed; normal room flow is active."
+    },
+    "testMode.status": {
+      "neZaman": "!test durum/status veya parametresiz test sorgusunda test oturumu varsa yalnız sorgulayana aşama bilgisi.",
+      "amac": "Yetkilinin test veya kural yönetimi işlemini açıklar.",
+      "tur": "mesaj",
+      "tr": "🧪 Test modu: {phase}",
+      "en": "🧪 Test mode: {phase}"
+    },
+    "testMode.off": {
+      "neZaman": "Test durum sorgusunda test oturumu yoksa yalnız sorgulayana kapalı bilgisi.",
+      "amac": "Yetkilinin test veya kural yönetimi işlemini açıklar.",
+      "tur": "mesaj",
+      "tr": "🧪 Test modu kapalı.",
+      "en": "🧪 Test mode is off."
+    },
+    "testMode.usage": {
+      "neZaman": "!test argümanları geçersiz olduğunda yalnız yazana kullanım yönergesi.",
+      "amac": "Yetkilinin test veya kural yönetimi işlemini açıklar.",
+      "tur": "mesaj",
+      "tr": "!test maç | !test diziliş | !test seri (!4) | !test penaltı red/blue | !test kapat | !test durum",
+      "en": "!test match | !test formation | !test shootout (!4) | !test penalty red/blue | !test off | !test status"
+    }
+  }
+}

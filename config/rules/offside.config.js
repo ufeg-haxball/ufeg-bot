@@ -1,0 +1,27 @@
+module.exports = Object.freeze({
+  enabled: true,
+  trackedPhases: Object.freeze(["match"]),
+  ballDiscId: 0,
+  touchTolerance: 0.25,
+  kickDistance: 4,
+  positionTolerance: 0.01,
+  reviewPauseMs: 3000,
+  restartArea: Object.freeze({
+    enabled: true,
+    radius: 250,
+    hiddenPosition: Object.freeze({ x: 0, y: -2000 }),
+    blockedFlag: 33554432,
+    redFlag: 2,
+    blueFlag: 4,
+    markerColor: 0x000004,
+  }),
+  line: Object.freeze({
+    enabled: true,
+    redColor: 0xe74c3c,
+    blueColor: 0x3498db,
+    markerLength: 4000,
+    fieldHeightRatio: 0.88,
+    reservedPlayerCount: 21,
+    hiddenPosition: Object.freeze({ x: 0, y: -3000 }),
+  }),
+});
